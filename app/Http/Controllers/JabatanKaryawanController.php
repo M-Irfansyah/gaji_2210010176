@@ -8,6 +8,7 @@ use App\Models\Jabatan;
 use App\Models\Karyawan;
 use Alert;
 
+
 class JabatanKaryawanController extends Controller
 {
     /**
@@ -101,5 +102,7 @@ class JabatanKaryawanController extends Controller
 
         return redirect()->route('jabatan-karyawan.index');
     }
+    
+
 }
 
